@@ -8,7 +8,7 @@ Official dataset release for:
 
 [![Paper](https://img.shields.io/badge/Paper-coming%20soon-blue)](#citation)
 [![Dataset](https://img.shields.io/badge/Status-data%20pending-orange)](#dataset-status)
-[![License](https://img.shields.io/badge/License-MIT-lightgrey)](#license)
+[![Code license](https://img.shields.io/badge/Code_license-MITNC--1.0-lightgrey)](#license)
 
 ## Overview
 
@@ -54,7 +54,7 @@ The research code is being organized for public release. For the latest code, se
 ## License
 
 - Dataset: To be determined upon release
-- Code: MIT License
+- Code only: Severin Ye's original code is available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). This source-available license permits commercial use except by Anthropic and other excluded parties. Third-party material retains its original terms.
 
 ## Contact
 
